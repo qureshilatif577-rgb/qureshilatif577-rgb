@@ -17,7 +17,6 @@ I'm a Computer Science student and developer who enjoys building practical softw
 - [**ORA**](https://github.com/qureshilatif577-rgb/ORA) — A responsive product concept website featuring an interactive clock, product finishes, and a demo shopping bag.
 - [**IronFit Gym**](https://github.com/qureshilatif577-rgb/IronFit-Gym) — A multi-section gym website with program, trainer, schedule, and contact sections.
 - [**Savora**](https://github.com/qureshilatif577-rgb/Savora-) — A restaurant website concept with menu filtering, sliders, and interactive forms.
-- [**Task Manager**](#) — Full-stack task management project developed during my internship. *(Repository link to be added.)*
 
 ## Practice & Learning
 
